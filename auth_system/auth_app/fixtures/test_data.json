@@ -1,0 +1,216 @@
+[
+    {
+        "model": "auth_app.role",
+        "pk": 1,
+        "fields": {
+            "name": "admin",
+            "description": "Full access to all resources"
+        }
+    },
+    {
+        "model": "auth_app.role",
+        "pk": 2,
+        "fields": {
+            "name": "manager",
+            "description": "Manage products and orders"
+        }
+    },
+    {
+        "model": "auth_app.role",
+        "pk": 3,
+        "fields": {
+            "name": "user",
+            "description": "Access to own resources"
+        }
+    },
+    {
+        "model": "auth_app.role",
+        "pk": 4,
+        "fields": {
+            "name": "guest",
+            "description": "Read-only public access"
+        }
+    },
+    {
+        "model": "auth_app.businesselement",
+        "pk": 1,
+        "fields": {
+            "name": "products",
+            "description": "Товары"
+        }
+    },
+    {
+        "model": "auth_app.businesselement",
+        "pk": 2,
+        "fields": {
+            "name": "orders",
+            "description": "Заказы"
+        }
+    },
+    {
+        "model": "auth_app.businesselement",
+        "pk": 3,
+        "fields": {
+            "name": "users",
+            "description": "Пользователи"
+        }
+    },
+    {
+        "model": "auth_app.businesselement",
+        "pk": 4,
+        "fields": {
+            "name": "rules",
+            "description": "Правила доступа"
+        }
+    },
+    {
+        "model": "auth_app.accessrule",
+        "pk": 1,
+        "fields": {
+            "role": 1,
+            "element": 1,
+            "read_permission": true,
+            "read_all_permission": true,
+            "create_permission": true,
+            "update_permission": true,
+            "update_all_permission": true,
+            "delete_permission": true,
+            "delete_all_permission": true
+        }
+    },
+    {
+        "model": "auth_app.accessrule",
+        "pk": 2,
+        "fields": {
+            "role": 1,
+            "element": 2,
+            "read_permission": true,
+            "read_all_permission": true,
+            "create_permission": true,
+            "update_permission": true,
+            "update_all_permission": true,
+            "delete_permission": true,
+            "delete_all_permission": true
+        }
+    },
+    {
+        "model": "auth_app.accessrule",
+        "pk": 3,
+        "fields": {
+            "role": 2,
+            "element": 1,
+            "read_permission": true,
+            "read_all_permission": true,
+            "create_permission": true,
+            "update_permission": true,
+            "update_all_permission": true,
+            "delete_permission": false,
+            "delete_all_permission": false
+        }
+    },
+    {
+        "model": "auth_app.accessrule",
+        "pk": 4,
+        "fields": {
+            "role": 3,
+            "element": 1,
+            "read_permission": true,
+            "read_all_permission": false,
+            "create_permission": true,
+            "update_permission": true,
+            "update_all_permission": false,
+            "delete_permission": true,
+            "delete_all_permission": false
+        }
+    },
+    {
+        "model": "auth_app.accessrule",
+        "pk": 5,
+        "fields": {
+            "role": 4,
+            "element": 1,
+            "read_permission": false,
+            "read_all_permission": true,
+            "create_permission": false,
+            "update_permission": false,
+            "update_all_permission": false,
+            "delete_permission": false,
+            "delete_all_permission": false
+        }
+    },
+    {
+        "model": "auth_app.accessrule",
+        "pk": 6,
+        "fields": {
+            "role": 1,
+            "element": 3,
+            "read_permission": true,
+            "read_all_permission": true,
+            "create_permission": true,
+            "update_permission": true,
+            "update_all_permission": true,
+            "delete_permission": true,
+            "delete_all_permission": true
+        }
+    },
+    {
+        "model": "auth_app.accessrule",
+        "pk": 7,
+        "fields": {
+            "role": 1,
+            "element": 4,
+            "read_permission": true,
+            "read_all_permission": true,
+            "create_permission": true,
+            "update_permission": true,
+            "update_all_permission": true,
+            "delete_permission": true,
+            "delete_all_permission": true
+        }
+    },
+    {
+        "model": "auth_app.accessrule",
+        "pk": 8,
+        "fields": {
+            "role": 2,
+            "element": 2,
+            "read_permission": true,
+            "read_all_permission": true,
+            "create_permission": true,
+            "update_permission": true,
+            "update_all_permission": false,
+            "delete_permission": true,
+            "delete_all_permission": false
+        }
+    },
+    {
+        "model": "auth_app.accessrule",
+        "pk": 9,
+        "fields": {
+            "role": 3,
+            "element": 2,
+            "read_permission": true,
+            "read_all_permission": false,
+            "create_permission": true,
+            "update_permission": true,
+            "update_all_permission": false,
+            "delete_permission": true,
+            "delete_all_permission": false
+        }
+    },
+    {
+        "model": "auth_app.accessrule",
+        "pk": 10,
+        "fields": {
+            "role": 4,
+            "element": 2,
+            "read_permission": true,
+            "read_all_permission": false,
+            "create_permission": false,
+            "update_permission": false,
+            "update_all_permission": false,
+            "delete_permission": false,
+            "delete_all_permission": false
+        }
+    }
+]
